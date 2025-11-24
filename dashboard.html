@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="utf-8"><title>Admin Dashboard</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<div class="nav"><div class="logo">NTT DATA</div><div></div></div>
+<div class="container page">
+  <h2>Admin Dashboard</h2>
+
+  <div class="analytics-grid">
+    <div class="card">
+      <h4>Status Breakdown</h4>
+      <canvas id="statusChart" width="400" height="200"></canvas>
+    </div>
+    <div class="card">
+      <h4>By Department</h4>
+      <canvas id="deptChart" width="400" height="200"></canvas>
+    </div>
+    <div class="card">
+      <h4>By Category</h4>
+      <canvas id="catChart" width="400" height="200"></canvas>
+    </div>
+  </div>
+
+  <h3 style="margin-top:18px;">Employee Feedback</h3>
+  <table id="feedbackTable"></table>
+
+  <h3 style="margin-top:18px;">Intern Feedback</h3>
+  <table id="internTable"></table>
+
+  <h3 style="margin-top:18px;">History</h3>
+  <div id="historyList" class="history-list"></div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="dashboard.js"></script>
+</body></html>

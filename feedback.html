@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="utf-8"><title>Feedback</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<div class="nav"><div class="logo">NTT DATA</div><div></div></div>
+<div class="container page form-card">
+  <h2>Submit Employee Feedback</h2>
+  <form id="feedbackForm">
+    <input id="name" placeholder="Your name (optional)">
+    <select id="department"><option>Hybrid Networks</option><option>Cybersecurity</option><option>Software Development</option><option>HR</option><option>Intern</option></select>
+    <select id="category"><option>General Workplace</option><option>Network Issues</option><option>Equipment Problems</option><option>Management Issues</option><option>Intern Suggestions</option></select>
+    <textarea id="message" placeholder="Write your feedback..." required></textarea>
+    <button type="submit">Send Feedback</button>
+  </form>
+  <p id="responseMessage" class="small"></p>
+  <p class="small" style="margin-top:12px;"><a href="home.html">Home</a> • <a href="intern.html">Intern Feedback</a> • <a href="admin_login.html">Admin</a></p>
+</div>
+<script src="feedback.js"></script>
+</body></html>
